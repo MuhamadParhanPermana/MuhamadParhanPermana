@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 Hi, I'm Muhamad Parhan Permana  
 
-<!--
-**MuhamadParhanPermana/MuhamadParhanPermana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Fullstack Developer** passionate about building personal projects and exploring new technologies.  
+I love exploring new ideas, experimenting with tech stacks, and turning concepts into real projects.  
+Always eager to learn, create, and grow through every challenge.  
+Open for freelance collaborations and new learning opportunities.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 Tech Stack  
+- HTML, CSS, JavaScript  
+- React, Node.js, Express  
+- MongoDB  
+
+---
+
+⚡ *"Every great project starts with curiosity and passion to create something better."*
