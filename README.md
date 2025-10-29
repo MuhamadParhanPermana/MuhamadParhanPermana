@@ -14,4 +14,11 @@ Open for freelance collaborations and new learning opportunities.
 
 ---
 
+### 🌱 Currently Learning  
+- Next.js  
+- TypeScript  
+- Modern backend practices  
+
+---
+
 ⚡ *"Every great project starts with curiosity and passion to create something better."*
